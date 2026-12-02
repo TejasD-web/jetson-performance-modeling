@@ -1,0 +1,6 @@
+    ------------------------------------------------------------- ----------- ------------
+    gpu__time_duration.sum                                                 ms        33.58
+    lts__d_sectors_fill_sysmem.sum                                     sector   67,108,972
+    lts__t_bytes_equiv_l1sectormiss_pipe_lsu_mem_global_op_st.sum       Gbyte         1.07
+    ------------------------------------------------------------- ----------- ------------
+
